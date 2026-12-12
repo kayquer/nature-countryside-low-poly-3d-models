@@ -4,17 +4,18 @@
 
 **[Descarga gratuita](https://kkyqr.itch.io/scitizia-nature-64)** (donación opcional)
 
-**Scitizia Nature 64** (Scitizia: natureza 64 bits) es una colección gratuita de **57 modelos low poly de naturaleza y borde de carretera**, con el aspecto retro de las consolas de 64 bits: 11 árboles (pinos, frondosos, ipê, palmera, bananero, cactus, árbol seco), 10 arbustos, matas, juncos y rocas (también con nieve), 12 construcciones de granja y carretera, 7 piezas de carretera (pórticos de salida y llegada, tres puentes, una presa y un muro de contención), 12 construcciones de aldea, montaña y selva y 5 piezas de túnel y ferrocarril. Son los modelos del mundo abierto del juego Kaltror Rally.
+**Scitizia Nature 64** (Scitizia: natureza 64 bits) es una colección gratuita de **65 modelos low poly de naturaleza y borde de carretera**, con el aspecto retro de las consolas de 64 bits: 11 árboles (pinos, frondosos, ipê, palmera, bananero, cactus, árbol seco), 10 arbustos, matas, juncos y rocas (también con nieve), 12 construcciones de granja y carretera, 7 piezas de carretera (pórticos de salida y llegada, tres puentes, una presa y un muro de contención), 12 construcciones de aldea, montaña y selva, 5 piezas de túnel y ferrocarril y 8 piezas de paisaje brasileño (araucaria, palmera buriti, embaúba, termitero, formación de arenisca, cascada, laguna con muelle y cerca de alambre). Son los modelos del mundo abierto del juego Kaltror Rally; las piezas de paisaje se hicieron solo para este pack, con el mismo kit.
 
 ## Qué incluye
 
 - **Árboles (11)** y **arbustos, hierba y rocas (10).**
 - **Granja y borde de carretera (12):** casitas, granero, depósito de agua, silos, molino.
 - **Carretera, puentes y presa (7)**, **aldea, montaña y selva (12)** y **túnel y ferrocarril (5).**
+- **Paisaje brasileño (8):** araucaria, buriti, embaúba, termitero, arenisca, cascada, laguna y cerca de alambre.
 
 ## Datos técnicos
 
-- 57 archivos glTF 2.0 binarios (.glb), de 3,1 a 608,1 KB; 12 a 4.650 triángulos.
+- 65 archivos glTF 2.0 binarios (.glb), de 3,1 a 606,9 KB; 12 a 4.650 triángulos.
 - Color por vértice y 8 texturas grises de 64 × 64 px.
 - Metros, Y hacia arriba, frente hacia +Z; los puentes vienen sin el piso de la pista.
 - Funciona en cualquier motor de juego, biblioteca 3D web o editor 3D que lea glTF 2.0.

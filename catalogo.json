@@ -33,6 +33,10 @@
   {
    "nome": "Túnel e ferrovia",
    "modelos": 5
+  },
+  {
+   "nome": "Paisagem brasileira",
+   "modelos": 8
   }
  ],
  "modelos": [
@@ -479,7 +483,7 @@
    "secao": "Sítio e beira de estrada",
    "descricao": "Celeiro vermelho de madeira com telhado de chapa",
    "triangulos": 112,
-   "kb": 21.6,
+   "kb": 20.4,
    "dimensoes": [
     10.6,
     8.4,
@@ -519,7 +523,7 @@
    "secao": "Sítio e beira de estrada",
    "descricao": "Porteira de madeira aberta entre dois mourões",
    "triangulos": 96,
-   "kb": 16.7,
+   "kb": 15.5,
    "dimensoes": [
     4.842,
     2.2,
@@ -538,7 +542,7 @@
    "secao": "Sítio e beira de estrada",
    "descricao": "Poste rural com cruzeta e isoladores",
    "triangulos": 96,
-   "kb": 17.9,
+   "kb": 16.7,
    "dimensoes": [
     1.8,
     8.6,
@@ -636,7 +640,7 @@
    "secao": "Sítio e beira de estrada",
    "descricao": "Cata-vento de bomba d'água em torre treliçada, 16 pás, leme e bebedouro redondo",
    "triangulos": 1712,
-   "kb": 229.6,
+   "kb": 229.1,
    "dimensoes": [
     6.325,
     13.025,
@@ -659,7 +663,7 @@
    "secao": "Sítio e beira de estrada",
    "descricao": "Cabana de madeira com varanda coberta, telhado de chapa verde, chaminé de pedra e lenha",
    "triangulos": 2310,
-   "kb": 308.3,
+   "kb": 307.1,
    "dimensoes": [
     8.2,
     7.21,
@@ -681,7 +685,7 @@
    "secao": "Estrada, pontes e represa",
    "descricao": "Pórtico de treliça azul com faixa LARGADA, refletores e bandeirinhas (estrada de 10,4 m)",
    "triangulos": 3060,
-   "kb": 425.6,
+   "kb": 425.5,
    "dimensoes": [
     11.494,
     7.316,
@@ -748,7 +752,7 @@
    "secao": "Estrada, pontes e represa",
    "descricao": "Ponte de 20 m: tábuas, guarda-corpo de madeira, pilares roliços (pista de 6,4 m)",
    "triangulos": 792,
-   "kb": 107.5,
+   "kb": 106.3,
    "dimensoes": [
     8,
     6.477,
@@ -827,7 +831,7 @@
    "secao": "Vilarejo, montanha e mata",
    "descricao": "Armazém abandonado de madeira com fachada falsa alta, vitrines, placa em branco e varanda coberta",
    "triangulos": 1684,
-   "kb": 227.6,
+   "kb": 226.4,
    "dimensoes": [
     7.967,
     8.84,
@@ -849,7 +853,7 @@
    "secao": "Vilarejo, montanha e mata",
    "descricao": "Bar de madeira de dois andares com fachada em degraus, portas de vaivém, varanda e sacada com balaústres",
    "triangulos": 3560,
-   "kb": 469.3,
+   "kb": 468.1,
    "dimensoes": [
     9.661,
     11.44,
@@ -871,7 +875,7 @@
    "secao": "Vilarejo, montanha e mata",
    "descricao": "Casinha de tábuas sobre toquinhos, telhado caído, janelas tapadas e porta entreaberta",
    "triangulos": 676,
-   "kb": 96.5,
+   "kb": 95.3,
    "dimensoes": [
     6.6,
     6.54,
@@ -893,7 +897,7 @@
    "secao": "Vilarejo, montanha e mata",
    "descricao": "Celeiro de telhado de duas inclinações, portão com X, porta do palheiro e frestas",
    "triangulos": 1054,
-   "kb": 149.8,
+   "kb": 148.6,
    "dimensoes": [
     9.803,
     9.404,
@@ -916,7 +920,7 @@
    "secao": "Vilarejo, montanha e mata",
    "descricao": "Tanque de aduelas com cintas de ferro sobre torre de pernas contraventadas, bica e escada",
    "triangulos": 1486,
-   "kb": 199.1,
+   "kb": 197.9,
    "dimensoes": [
     4.7,
     12.05,
@@ -937,7 +941,7 @@
    "secao": "Vilarejo, montanha e mata",
    "descricao": "Cabana de pedra e madeira de telhado íngreme, sacada na empena, venezianas, chaminé e lenha",
    "triangulos": 4202,
-   "kb": 550.3,
+   "kb": 549.1,
    "dimensoes": [
     9.483,
     11.787,
@@ -958,7 +962,7 @@
    "secao": "Vilarejo, montanha e mata",
    "descricao": "A mesma cabana com neve no telhado, na sacada e montes no pé das paredes",
    "triangulos": 4650,
-   "kb": 608.1,
+   "kb": 606.9,
    "dimensoes": [
     10.22,
     11.796,
@@ -979,7 +983,7 @@
    "secao": "Vilarejo, montanha e mata",
    "descricao": "Abrigo de paredes grossas, telhado de lajes, porta baixa, banco e marco de pedras",
    "triangulos": 784,
-   "kb": 109.7,
+   "kb": 108.5,
    "dimensoes": [
     6.057,
     5.009,
@@ -1000,7 +1004,7 @@
    "secao": "Vilarejo, montanha e mata",
    "descricao": "O mesmo abrigo coberto de neve",
    "triangulos": 1068,
-   "kb": 146.4,
+   "kb": 145.2,
    "dimensoes": [
     7.72,
     5.229,
@@ -1040,7 +1044,7 @@
    "secao": "Vilarejo, montanha e mata",
    "descricao": "Cobertura aberta de quatro águas em palha sobre esteios roliços, piso de tábuas, mesa, bancos e rede",
    "triangulos": 480,
-   "kb": 77.8,
+   "kb": 76.7,
    "dimensoes": [
     5.586,
     6,
@@ -1062,7 +1066,7 @@
    "secao": "Vilarejo, montanha e mata",
    "descricao": "Plataforma de madeira sobre palafitas com escada, guarda-corpo, telhado de palha, caixotes e lampião",
    "triangulos": 922,
-   "kb": 135.2,
+   "kb": 134.1,
    "dimensoes": [
     6,
     6.29,
@@ -1104,7 +1108,7 @@
    "secao": "Túnel e ferrovia",
    "descricao": "6,2 m de linha reta para emendar: lastro de brita, dormentes de madeira e dois trilhos (bitola de 1,6 m)",
    "triangulos": 174,
-   "kb": 29.9,
+   "kb": 28.8,
    "dimensoes": [
     4.4,
     0.58,
@@ -1165,7 +1169,7 @@
    "secao": "Túnel e ferrovia",
    "descricao": "Poste de madeira de 6,6 m com cruzeta, mãos-francesas e quatro isoladores",
    "triangulos": 152,
-   "kb": 25.1,
+   "kb": 23.9,
    "dimensoes": [
     1.7,
     6.6,
@@ -1178,6 +1182,161 @@
    ],
    "arquivo": "modelos/poste_de_telegrafo.glb",
    "previa": "previas/poste_de_telegrafo.png"
+  },
+  {
+   "id": "araucaria",
+   "nome": "Araucária",
+   "secao": "Paisagem brasileira",
+   "descricao": "Pinheiro-do-paraná de 18 m: tronco reto e os galhos só no alto, com os tufos achatados formando a copa em candelabro",
+   "triangulos": 720,
+   "kb": 94.3,
+   "dimensoes": [
+    13.018,
+    17.953,
+    13.814
+   ],
+   "base_y": 0,
+   "materiais": [
+    "liso"
+   ],
+   "arquivo": "modelos/araucaria.glb",
+   "previa": "previas/araucaria.png"
+  },
+  {
+   "id": "buriti",
+   "nome": "Buriti",
+   "secao": "Paisagem brasileira",
+   "descricao": "Palmeira de vereda de 16 m: estipe reto com anéis, saia de folhas secas, cachos de coco e coroa de folhas em leque",
+   "triangulos": 668,
+   "kb": 87.6,
+   "dimensoes": [
+    8.51,
+    16.387,
+    8.496
+   ],
+   "base_y": 0,
+   "materiais": [
+    "liso"
+   ],
+   "arquivo": "modelos/buriti.glb",
+   "previa": "previas/buriti.png"
+  },
+  {
+   "id": "embauba",
+   "nome": "Embaúba",
+   "secao": "Paisagem brasileira",
+   "descricao": "Árvore de tronco branco e poucos galhos, com as folhas palmadas prateadas em guarda-chuva nas pontas (10 m)",
+   "triangulos": 648,
+   "kb": 85,
+   "dimensoes": [
+    6.141,
+    9.976,
+    5.75
+   ],
+   "base_y": 0,
+   "materiais": [
+    "liso"
+   ],
+   "arquivo": "modelos/embauba.glb",
+   "previa": "previas/embauba.png"
+  },
+  {
+   "id": "cupinzeiro",
+   "nome": "Cupinzeiro",
+   "secao": "Paisagem brasileira",
+   "descricao": "Montículo de terra vermelha de 2 m com dois menores encostados e capim seco em volta, como nos pastos do cerrado",
+   "triangulos": 270,
+   "kb": 36.3,
+   "dimensoes": [
+    3.31,
+    2.196,
+    3.08
+   ],
+   "base_y": -0.196,
+   "materiais": [
+    "liso"
+   ],
+   "arquivo": "modelos/cupinzeiro.glb",
+   "previa": "previas/cupinzeiro.png"
+  },
+  {
+   "id": "formacao_de_arenito",
+   "nome": "Formação de arenito",
+   "secao": "Paisagem brasileira",
+   "descricao": "Pilar de arenito em camadas, estreito embaixo e largo em cima (10 m), outro pilar menor, mato no topo e blocos caídos",
+   "triangulos": 564,
+   "kb": 74.2,
+   "dimensoes": [
+    10.238,
+    10.76,
+    6.881
+   ],
+   "base_y": -0.184,
+   "materiais": [
+    "liso"
+   ],
+   "arquivo": "modelos/formacao_de_arenito.glb",
+   "previa": "previas/formacao_de_arenito.png"
+  },
+  {
+   "id": "cachoeira",
+   "nome": "Cachoeira",
+   "secao": "Paisagem brasileira",
+   "descricao": "Queda d'água de 6 m entre dois maciços de pedra, com o poço, a espuma, as pedras da borda, o riacho saindo para a frente e musgo no alto",
+   "triangulos": 616,
+   "kb": 80.8,
+   "dimensoes": [
+    17.048,
+    8.517,
+    18.815
+   ],
+   "base_y": -0.522,
+   "materiais": [
+    "liso"
+   ],
+   "arquivo": "modelos/cachoeira.glb",
+   "previa": "previas/cachoeira.png"
+  },
+  {
+   "id": "lagoa_com_margem",
+   "nome": "Lagoa com margem",
+   "secao": "Paisagem brasileira",
+   "descricao": "Lagoa de 17 × 13 m com margem de terra, pedras, juncos, capim, folhas flutuando com flores e um trapiche de tábuas",
+   "triangulos": 916,
+   "kb": 122.3,
+   "dimensoes": [
+    17.048,
+    1.962,
+    13.01
+   ],
+   "base_y": -0.202,
+   "materiais": [
+    "liso",
+    "madeira"
+   ],
+   "arquivo": "modelos/lagoa_com_margem.glb",
+   "previa": "previas/lagoa_com_margem.png"
+  },
+  {
+   "id": "cerca_de_arame",
+   "nome": "Cerca de arame",
+   "secao": "Paisagem brasileira",
+   "descricao": "Módulo de 6 m de cerca de pasto: quatro mourões tortos, escoras nas pontas e quatro fios de arame com barriga entre os mourões",
+   "triangulos": 276,
+   "kb": 42.1,
+   "dimensoes": [
+    6.172,
+    1.799,
+    0.603
+   ],
+   "base_y": -0.197,
+   "materiais": [
+    "madeira",
+    "metal",
+    "liso"
+   ],
+   "arquivo": "modelos/cerca_de_arame.glb",
+   "previa": "previas/cerca_de_arame.png"
   }
  ]
 }
